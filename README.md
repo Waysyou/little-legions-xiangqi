@@ -91,7 +91,8 @@ npm run check
 npm run build
 ```
 
-> 若使用免安装 Windows 发行包，直接双击 `Play.bat` 即可启动。
+> 若使用免安装 Windows 发行包，直接双击 `Play.bat` 即可启动；从源码克隆时请先执行 `npm install && npm run build` 生成 `dist/`。
+> `scripts/playtest-*.js` 为验收期 Playwright CLI 浏览器回归脚本，不包含在 `package.json` 依赖中；相关验收说明见 [VALIDATION.md](VALIDATION.md)。
 
 ---
 
@@ -119,6 +120,10 @@ little-legions-xiangqi/
 │   └── serve.mjs              # 轻量本地静态服务器
 ├── docs/screenshots/          # README 展示截图
 ├── licenses/                  # Three.js 与 Vite 许可文件
+├── index.html                 # 页面入口
+├── package.json               # 项目配置与 npm 脚本
+├── package-lock.json          # 依赖锁定文件
+├── vite.config.js             # Vite 构建配置
 ├── DESIGN.md                  # 设计文档
 ├── VALIDATION.md              # 验证与测试记录
 ├── Play.bat                   # Windows 发行包启动脚本

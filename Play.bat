@@ -1,6 +1,13 @@
 @echo off
 setlocal
 cd /d "%~dp0"
+if not exist "%~dp0dist\index.html" (
+  echo [!] dist\index.html not found.
+  echo If you cloned the source repository, run "npm install && npm run build" first,
+  echo or download a pre-built release package.
+  pause
+  exit /b 1
+)
 if exist "%~dp0runtime\node.exe" (
   "%~dp0runtime\node.exe" "%~dp0scripts\serve.mjs"
   exit /b
