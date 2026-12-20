@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.playwright-cli/
+output/
+runtime/
+releases/
+*.zip
+*.exe
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,51 @@
+[
+  {
+    "kind": "pawn",
+    "file": "pawn.glb",
+    "bytes": 53300,
+    "meshes": 4,
+    "triangles": 1160
+  },
+  {
+    "kind": "advisor",
+    "file": "advisor.glb",
+    "bytes": 53296,
+    "meshes": 4,
+    "triangles": 1160
+  },
+  {
+    "kind": "bishop",
+    "file": "bishop.glb",
+    "bytes": 53240,
+    "meshes": 4,
+    "triangles": 1160
+  },
+  {
+    "kind": "knight",
+    "file": "knight.glb",
+    "bytes": 53240,
+    "meshes": 4,
+    "triangles": 1160
+  },
+  {
+    "kind": "cannon",
+    "file": "cannon.glb",
+    "bytes": 53304,
+    "meshes": 4,
+    "triangles": 1160
+  },
+  {
+    "kind": "rook",
+    "file": "rook.glb",
+    "bytes": 53300,
+    "meshes": 4,
+    "triangles": 1160
+  },
+  {
+    "kind": "king",
+    "file": "king.glb",
+    "bytes": 65152,
+    "meshes": 5,
+    "triangles": 1448
+  }
+]
